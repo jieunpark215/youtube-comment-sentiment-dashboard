@@ -1,76 +1,104 @@
-# 🎬 한국 대표 예능 3사 댓글 감성분석 비교 대시보드
-> YouTube Comment Sentiment Analysis Dashboard
-> 유퀴즈 on the Block vs 런닝맨 vs 놀면뭐하니
+# YouTube 댓글 감성 분석 대시보드
+
+YouTube Data API를 활용하여 국내 대표 예능 프로그램의 댓글을 수집하고, 한국어 감성 분석 모델을 적용하여 프로그램별 시청자 반응을 비교·분석한 대시보드입니다.
 
 ---
 
-## 📌 프로젝트 개요
-한국 대표 예능 프로그램 3개의 YouTube 댓글 데이터를 수집하여
-프로그램별 시청자 반응과 감성을 비교 분석하고 대시보드로 시각화합니다.
+## 사용 기술
 
----
-
-## 🎯 분석 목표
-- 3개 예능 프로그램 YouTube 댓글 데이터 수집 및 비교
-- 프로그램별 긍정 / 부정 / 중립 감성 비율 분석
-- 프로그램별 주요 키워드 및 Word Cloud 시각화
-- Hugging Face 한국어 모델을 활용한 댓글 감성 분류
-- Streamlit 대시보드로 결과 시각화
-
----
-
-## 🛠️ 기술 스택
-| 분류 | 기술 |
-|------|------|
+| 구분 | 기술 |
+| --- | --- |
+| 언어 | Python |
 | 데이터 수집 | YouTube Data API v3 |
-| 전처리 | Pandas, 한국어 텍스트 정제 |
-| 텍스트 분석 | Word Cloud, 키워드 빈도 분석 |
-| 감성 분석 | Hugging Face 한국어 모델 |
+| 데이터 처리 | Pandas |
+| 자연어 처리 | Hugging Face Transformers |
+| 텍스트 분석 | Word Cloud, Keyword Frequency Analysis |
 | 시각화 | Matplotlib, Seaborn |
 | 대시보드 | Streamlit |
 | 협업 | GitHub, Notion |
 
 ---
 
-## 👥 팀 구성
-| 이름 | 역할 | 담당 업무 |
-|------|------|-----------|
-| 이호주 | 데이터 수집 | YouTube API 크롤링 |
-| 박지은 | 데이터 전처리 | 한국어 텍스트 정제, 토큰화 |
-| 박채연 | 감성 분석 | Hugging Face 모델 적용 |
-| 이석현 | 시각화/대시보드 | Word Cloud, Streamlit 제작 |
-| 수광 | EDA + PPT | 탐색적 분석, PPT 제작 |
-| 유동건 | PPT + 발표 | PPT 디자인, 최종 발표 |
+## 분석 대상
+
+| 프로그램 | 플랫폼 |
+| --- | --- |
+| 유 퀴즈 온 더 블럭 | YouTube |
+| 런닝맨 | YouTube |
+| 놀면 뭐하니? | YouTube |
 
 ---
 
-## 📅 진행 일정
-| 기간 | 내용 |
-|------|------|
-| 5/18 ~ 5/23 | 데이터 수집 & 전처리 |
-| 5/24 ~ 5/28 | EDA 분석, Word Cloud |
-| 5/29 ~ 6/01 | 감성 분석 모델링 |
-| 6/02 ~ 6/05 | 대시보드 제작 & 코드 통합 |
-| 6/06 ~ 6/07 | PPT 제작, 최종 리허설 |
-| 6/08 | 최종 발표 |
+## 분석 결과
+
+### 댓글 수집 및 전처리
+
+<p align="center">
+<img src="images/data_collection.png" width="900">
+</p>
 
 ---
 
-## ⚙️ 설치 방법
-```bash
-# 레포 클론
-git clone https://github.com/hoju-spe/youtube-sentiment-analysis.git
-cd youtube-sentiment-analysis
+### 감성 분석
 
-# 라이브러리 설치
-pip install google-api-python-client python-dotenv pandas
-
-# .env 파일 생성 후 API 키 입력
-YOUTUBE_API_KEY=여기에_API키_입력
-```
+<p align="center">
+<img src="images/sentiment_analysis.png" width="900">
+</p>
 
 ---
 
-## ⚠️ 주의사항
-- `.env` 파일은 절대 GitHub에 올리지 마세요!
-- YouTube API 하루 할당량: 10,000 유닛
+### 대시보드
+
+<p align="center">
+<img src="images/dashboard1.png" width="900">
+</p>
+
+<p align="center">
+<img src="images/dashboard2.png" width="900">
+</p>
+
+<p align="center">
+<img src="images/dashboard3.png" width="900">
+</p>
+
+---
+
+## 프로젝트 목적
+
+본 프로젝트는 국내 대표 예능 프로그램의 YouTube 댓글을 자동으로 수집하고, 한국어 감성 분석 모델을 활용하여 프로그램별 시청자 반응을 비교·분석하기 위해 수행되었습니다.
+
+댓글 데이터를 전처리한 후 감성 분류와 키워드 분석을 수행하고, 결과를 Streamlit 기반 대시보드로 시각화하여 프로그램별 여론과 감성 분포를 직관적으로 확인할 수 있도록 구현했습니다.
+
+---
+
+## 프로젝트 정보
+
+**팀 프로젝트 (6인)**
+
+### 담당 역할
+
+- YouTube 댓글 데이터 전처리
+- 한국어 텍스트 정제 및 토큰화
+- 데이터 품질 개선 및 분석용 데이터셋 구축
+- GitHub 기반 협업 및 코드 관리
+
+---
+
+## 만든 사람
+
+**박지은**
+
+GitHub: https://github.com/jieunpark215
+
+Velog: https://velog.io/@parkjieun
+
+---
+
+## 참고 자료
+
+- YouTube Data API v3
+- Hugging Face Transformers
+- Streamlit
+- Pandas
+- Matplotlib
+- Seaborn
