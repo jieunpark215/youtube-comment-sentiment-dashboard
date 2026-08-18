@@ -31,18 +31,10 @@ YouTube Data API를 활용하여 국내 대표 예능 프로그램의 댓글을 
 
 ## 분석 결과
 
-### 댓글 수집 및 전처리
+### 시스템 아키텍처
 
 <p align="center">
-<img src="images/data_collection.png" width="900">
-</p>
-
----
-
-### 감성 분석
-
-<p align="center">
-<img src="images/sentiment_analysis.png" width="900">
+  <img src="./images/system_architecture.png" width="900" />
 </p>
 
 ---
@@ -50,15 +42,19 @@ YouTube Data API를 활용하여 국내 대표 예능 프로그램의 댓글을 
 ### 대시보드
 
 <p align="center">
-<img src="images/dashboard1.png" width="900">
+  <img src="./images/dashboard_overview.png" width="900" />
+</p>
+
+---
+
+### 감성 분석 결과
+
+<p align="center">
+  <img src="./images/sentiment_comparison.png" width="900" />
 </p>
 
 <p align="center">
-<img src="images/dashboard2.png" width="900">
-</p>
-
-<p align="center">
-<img src="images/dashboard3.png" width="900">
+  <img src="./images/wordcloud_analysis.png" width="900" />
 </p>
 
 ---
